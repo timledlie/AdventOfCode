@@ -8,5 +8,5 @@ counts = defaultdict(int)
 for type_id in inventory:
     counts[int(type_id.strip())] += 1
 
-counts = sorted(counts.items(), key=lambda x: x[1], reverse=True)
+counts = sorted(counts.items(), key=lambda x: x[1])
 print(counts[0][0] * counts[1][0] * counts[2][0])
