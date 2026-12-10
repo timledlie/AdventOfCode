@@ -13,12 +13,8 @@ def is_sequence_possible(n, barcode):
                 return False
     return True
 
-
-total_instructions = 0
-for barcode in barcodes:
-    for n in range(1, len(barcode) + 1):
-        if is_sequence_possible(n, barcode):
-            break
-    total_instructions += n
-
-print(total_instructions)
+barcode = ''.join(barcodes)
+for n in range(1, len(barcode) + 1):
+    if is_sequence_possible(n, barcode):
+        print(n)
+        break
